@@ -1,0 +1,149 @@
+# =========================
+# Python
+# =========================
+
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Python extension modules
+*.so
+*.pyd
+*.dll
+
+# =========================
+# Virtual environments
+# =========================
+
+.venv/
+venv/
+env/
+ENV/
+
+# =========================
+# Packaging / Build
+# =========================
+
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+pip-wheel-metadata/
+
+# PyInstaller
+*.spec
+*.manifest
+
+# =========================
+# Cache / Test
+# =========================
+
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# =========================
+# IDE / Editor
+# =========================
+
+.vscode/
+.idea/
+
+*.swp
+*.swo
+*~
+
+# =========================
+# OS generated
+# =========================
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+
+# =========================
+# Logs
+# =========================
+
+*.log
+logs/
+log/
+
+# =========================
+# Temporary files
+# =========================
+
+tmp/
+temp/
+*.tmp
+*.temp
+*.bak
+*.old
+
+# =========================
+# Local app data
+# =========================
+
+# X検索ツールのローカル履歴
+x_search_history.json
+
+# 設定・状態ファイルを今後追加する場合
+settings.json
+config.local.json
+*.local.json
+
+# =========================
+# Secrets / Environment
+# =========================
+
+.env
+.env.*
+!.env.example
+
+secrets.json
+credentials.json
+
+# =========================
+# SQLite / Local databases
+# =========================
+
+*.db
+*.sqlite
+*.sqlite3
+
+# =========================
+# Exported / Generated data
+# =========================
+
+exports/
+output/
+outputs/
+
+# =========================
+# Executables
+# =========================
+
+*.exe
+*.msi
+
+# =========================
+# Archives
+# =========================
+
+*.zip
+*.7z
+*.rar
+*.tar
+*.gz
+
